@@ -1,0 +1,36 @@
+{
+  "name": "web-color-lut",
+  "version": "0.1.0",
+  "description": "3D cube LUT parser and grading engine.",
+  "keywords": [
+    "typescript",
+    "browser",
+    "client-side",
+    "web-apis",
+    "color",
+    "color-grading",
+    "lut",
+    "color-lut"
+  ],
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "lint": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0",
+    "@types/node": "^22.0.0"
+  }
+}
